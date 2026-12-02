@@ -1,5 +1,13 @@
 # CS131 Box Office Analysis
 
+## TODO
+
+- [ ] Complete the final report with the dataset source, cleaning decisions, methods, findings, limitations, and conclusions.
+- [ ] Fill in the team roster and each member's contributions.
+- [ ] Review the workflow and cleaning decisions together, then rerun the analysis using the instructor-altered CSV.
+- [ ] Convert the finished report to PDF.
+- [ ] Prepare the final submission according to the professor's instructions.
+
 A Unix workflow for investigating, cleaning, and analyzing the instructor-altered Movies Box Office Dataset (2000–2024).
 
 ## Run
