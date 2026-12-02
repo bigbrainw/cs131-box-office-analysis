@@ -1,0 +1,12 @@
+Stage 1 - CSV inspection, validation and cleaning
+row 1414 - Year 207 corrected to 2007 using surrounding ranks 12 and 14
+row 1541 - normalized decimal comma in Rating
+row 4452 - normalized whitespace/case in Release Group
+Input records - 5000
+Accepted records - 4999
+Quarantined records - 1
+Missing-value counts - diagnostics/missing_values.csv
+Revenue mismatches - 63
+Percentage mismatches - 5
+Exact duplicates quarantined - 0
+Repeated title/year pairs retained - 1

@@ -1,0 +1,70 @@
+row 152 - revenue mismatch; gap=13607
+row 414 - revenue mismatch; gap=347
+row 483 - revenue mismatch; gap=28
+row 631 - revenue mismatch; gap=655
+row 728 - revenue mismatch; gap=356
+row 802 - revenue mismatch; gap=12832
+row 806 - revenue mismatch; gap=4023
+row 820 - revenue mismatch; gap=730
+row 839 - revenue mismatch; gap=219
+row 843 - revenue mismatch; gap=10069
+row 846 - revenue mismatch; gap=2349
+row 860 - revenue mismatch; gap=311
+row 867 - revenue mismatch; gap=744
+row 874 - revenue mismatch; gap=6946
+row 879 - revenue mismatch; gap=12462
+row 970 - revenue mismatch; gap=5640
+row 980 - quarantined; Foreign % must be a nonnegative number; Year must be a nonnegative number; Year outside 2000-2024; Vote_Count must be a nonnegative integer; Rating outside score/10 range 0-10
+row 1082 - revenue mismatch; gap=132
+row 1205 - revenue mismatch; gap=472
+row 1213 - revenue mismatch; gap=7619
+row 1220 - revenue mismatch; gap=30953
+row 1231 - revenue mismatch; gap=335
+row 1236 - revenue mismatch; gap=268
+row 1259 - revenue mismatch; gap=447
+row 1306 - revenue mismatch; gap=176
+row 1403 - revenue mismatch; gap=4168
+row 1405 - revenue mismatch; gap=2771
+row 1407 - revenue mismatch; gap=1062
+row 1423 - revenue mismatch; gap=236
+row 1427 - revenue mismatch; gap=846
+row 1434 - revenue mismatch; gap=48
+row 1492 - revenue mismatch; gap=47
+row 1510 - revenue mismatch; gap=313
+row 1556 - revenue mismatch; gap=1346
+row 1572 - revenue mismatch; gap=12
+row 1587 - revenue mismatch; gap=1260
+row 1608 - revenue mismatch; gap=212
+row 1613 - revenue mismatch; gap=44782
+row 1634 - revenue mismatch; gap=1228
+row 1636 - revenue mismatch; gap=1332
+row 1638 - revenue mismatch; gap=236
+row 1667 - revenue mismatch; gap=530
+row 1771 - revenue mismatch; gap=1344
+row 1917 - revenue mismatch; gap=149
+row 2058 - revenue mismatch; gap=7057
+row 2456 - revenue mismatch; gap=72
+row 4050 - revenue mismatch; gap=1321
+row 4059 - revenue mismatch; gap=5617
+row 4093 - revenue mismatch; gap=2937
+row 4130 - revenue mismatch; gap=970
+row 4135 - revenue mismatch; gap=262
+row 4136 - revenue mismatch; gap=593
+row 4142 - revenue mismatch; gap=4210
+row 4151 - revenue mismatch; gap=28362
+row 4151 - percentage mismatch
+row 4335 - revenue mismatch; gap=187960
+row 4335 - percentage mismatch
+row 4375 - revenue mismatch; gap=613030
+row 4375 - percentage mismatch
+row 4457 - revenue mismatch; gap=24340
+row 4461 - revenue mismatch; gap=588941
+row 4461 - percentage mismatch
+row 4513 - repeated title/year retained for review; first row 4460
+row 4533 - revenue mismatch; gap=161199
+row 4533 - percentage mismatch
+row 4538 - revenue mismatch; gap=5810
+row 4716 - revenue mismatch; gap=5108
+row 4729 - revenue mismatch; gap=16824
+row 4789 - revenue mismatch; gap=963
+row 4954 - revenue mismatch; gap=8305

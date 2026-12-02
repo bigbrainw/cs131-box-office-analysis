@@ -1,0 +1,5 @@
+.DS_Store
+run/
+.box-office-work.*/
+enhanced_box_office_data*.csv
+*.zip

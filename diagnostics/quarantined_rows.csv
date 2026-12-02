@@ -1,0 +1,2 @@
+source_row,reason,raw_record
+980,Foreign % must be a nonnegative number; Year must be a nonnegative number; Year outside 2000-2024; Vote_Count must be a nonnegative integer; Rating outside score/10 range 0-10,"179,French Spies,13844465,0,0,13844465,""Adventure, Comedy"",4.9/10,295,fr,France,,"
